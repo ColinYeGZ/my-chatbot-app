@@ -1,0 +1,6 @@
+# /netlify.toml
+
+# This is the configuration file for Netlify.
+# It tells Netlify where to find the serverless functions.
+[functions]
+  directory = "netlify/functions"
